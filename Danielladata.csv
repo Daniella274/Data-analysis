@@ -1,0 +1,51 @@
+﻿Student_ID,Name,Gender,Age,Grade_Level,Subject,Study_Hours,Attendance_%,Test_Score,Assignment_Score,Study_Method,Internet_Access,Passed
+ST001, John Smith ,Male,14,Grade 8,Mathematics,5,92,85,88,Online,Yes,Yes
+ST002,Mary Johnson,female,13,grade 8,Science,3,85,72,75,Group,Yes,Yes
+ST003,David Brown,Male,14,Grade 9,Mathematics,6 hrs,96,91,94,Self-study,Yes,Yes
+ST004,Sarah Williams, Female ,15,Grade 9,English,4,88,78,82,group,No,Yes
+ST005,Michael Davis,male,,G8,Science,2,79,61,68,Online,YES,No
+ST006,Emily Wilson,FEMALE,13,Grade 7,Mathematics,7,98,95,97,Self-study,Yes,Yes
+ST007,James Taylor,Male,15,Grade 9,Science,4,90,81,79,Group,Yes,Yes
+ST008,Olivia Moore,female,14,Grade 8,English,3hrs,84%,69,72,Online,Yes,Yes
+ST009,Daniel Anderson,Male,13,Grade 7,Mathematics,5,91,87,85,Self Study,No,Yes
+ST010,Sophia Thomas,female,15,Grade 9,Science,6,95,93,90,Online,Yes,Yes
+ST011,William Jackson,Male,14,Grade 8,Mathematics,one,72,55,60,Group,No,No
+ST012,Ava White,Female,13,Grade 7,English,4,89,76,80,Self-study,Yes,Yes
+ST013,Joseph Harris, MALE ,15,Grade 9,Science,5,93,88,91,Online,Yes,Yes
+ST014,Isabella Martin,Female,14,Grade 8,Mathematics,3,86,74,77,Group,Yes,Yes
+ST015,Charles Thompson,Male,13,Grade 7,Science,2,81,63,65,Self-study,No,No
+ST016,Mia Garcia,Female,15,Grade 9,English,6,97,94,92,Online,y,Yes
+ST017,Thomas Martinez,Male,14,Grade 8,Mathematics,4,90,82,84,Group,Yes,Yes
+ST018,Amelia Robinson,female,13,Grade 7,Science,3,87,71,73,Online,Yes,Yes
+ST019,Christopher Clark,Male,15,Grade 9,Mathematics,7,99,96,95,self study,Yes,Yes
+ST020,Harper Rodriguez,Female,14,Grade 8,English,2,76,58,62,Group,No,No
+ST021,Matthew Lewis,Male,13,Grade 7,Mathematics,5,94,84,86,Online,Yes,Yes
+ST022,Evelyn Lee,Female,15,G9,Science,4,89,79,81,Self-study,Yes,Yes
+ST023, Anthony  Clark ,Male,14,Grade 8,English,3,83,67,70,Group,No,Yes
+ST024,Abigail Hall,Female,13,Grade 7,Mathematics,6,96,90,93,Online,Yes,Yes
+ST025,Joshua Allen,Male,15,Grade 9,Science,2,78,59,64,Self-study,No,No
+ST026,Elizabeth Young,Female,14,Grade 8,Mathematics,5,91,86,89,Group,Yes,Yes
+ST027,Andrew Hernandez,Male,13,Grade 7, english ,4,88,75,78,Online,Yes,Yes
+ST028,Sofia King,Female,15,Grade 9,Science,7,98,97,96,Self-study,Yes,Yes
+ST029,Ryan Wright,Male,14,Grade 8,Mathematics,3,85,70,74,Group,Yes,Yes
+ST030,Ella Lopez,Female,13,Grade 7,English,2,80,,67,Online,No,No
+ST031,Noah Hill,Male,15,Grade 9,Science,5,93,85,88,Self-study,Yes,Yes
+ST032,Grace Scott,Female,14,Grade 8,Mathematics,4,87,78,80,Group,Yes,Yes
+ST033,Benjamin Green,Male,13,Grade 7,Science,1,110,48,55,Online,No,No
+ST034,Chloe Adams,Female,15,Grade 9,English,6,95,92,94,Self-study,Yes,Yes
+ST035,Lucas Baker,Male,14,Grade 8,Mathematics,5,90,83,85,Group,Yes,Yes
+ST036,Lily Nelson,Female,13,Grade 7,Science,-2,84,68,71,Online,Yes,Yes
+ST037,Henry Carter,Male,15,Grade 9,Mathematics,8,100,98,99,Self-study,Yes,Yes
+ST038,Zoe Mitchell,Female,14,Grade 8,English,4,89,77,83,Group,No ,Yes
+ST039,Alexander Perez,Male,13,Grade 7,Science,2,77,57,61,Online,No,No
+ST040,Hannah Roberts,Female,15,Grade 9,Mathematics,6,94,89,91,Self-study,Yes,Yes
+ST041 ,Daniel Anderson ,Male,13,Grade 7,Mathematics,5,91,87,85,Self Study,No,yes
+ST042,Emma Turner,Female,14,Grade 8,Science,3,86,73,76,Group,Yes,Yes
+ST043,Ethan Phillips,Male,15,Grade 9,English,4,92,80,84,Online,Yes,Yes
+ST044,Layla Campbell,Female,13,Grade 7,Mathematics,2,79,60,sixty-five,Self-study,No,No
+ST045,Mason Parker,Male,14,Grade 8,Science,5,90,84,86,Group,Yes,Yes
+ST046,Aria Evans,Female,15,Grade 9,English,7,97,95,96,Online,Yes,Yes
+ST047,Logan Edwards,Male,30,Grade 7,Mathematics,3,82,66,69,Group,No,Yes
+ST048,Scarlett Collins,Female,14,Grade 8,Science,4,88,79,82,Self-study,Yes,Yes
+ST049,Jacob Stewart,Male,15,Grade 9,Mathematics,6 hours,94,91,90,Online,Yes,Yes
+ST050,Nora Sanchez,F,13,Grade 7,English,2,75,56,60,Group,No,No
